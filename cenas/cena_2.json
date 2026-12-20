@@ -1,0 +1,72 @@
+{
+    "parte_1": {
+        "tileset": "tileset_1"
+    },
+    "parte_2": {
+        "music": "music_1"
+    },
+    "parte_3": {
+        "cinematic": {
+            "tilesets": [
+                "tileset_1",
+                "tileset_2",
+                "tileset_3"
+            ]
+        },
+        "textos": {
+            "texto_1": [
+                "Texto de cinematic 1",
+                "Texto de cinematic 2",
+                "Texto de cinematic 3",
+                "Texto de cinematic 4",
+                "Texto de cinematic 5"
+            ]
+        }
+    },
+    "parte_4": {
+        "dialogo": {
+            "fala_1": {
+                "position": 0,
+                "image": "Daniel_1",
+                "name": "Daniel",
+                "texto": [
+                    "Olá, eu sou Daniel",
+                    "Vim fazer parte desse jogo maravilhoso"
+                ]
+            },
+            "fala_2": {
+                "position": 1,
+                "image": "Jason_1",
+                "name": "Jason",
+                "texto": [
+                    "Que seja um ótimo jogo",
+                    "Aproveite!!!",
+                    "Vamos alterar uma variável agora, ok?!"
+                ]
+            }
+        }
+    },
+    "parte_5": {
+        "alterar": "cenaAtual",
+        "valor": 3
+    },
+    "parte_6": {
+        "escolhas": {
+            "escolha_1": {
+                "texto": "Escolha 1",
+                "conseq": "var_2",
+                "valor": "valor_3"
+            },
+            "escolha_2": {
+                "texto": "Escolha 2",
+                "conseq": "var_2",
+                "valor": "valor_4"
+            },
+            "escolha_3": {
+                "texto": "Escolha 3",
+                "conseq": "var_2",
+                "valor": "valor_4"
+            }
+        }
+    }
+}

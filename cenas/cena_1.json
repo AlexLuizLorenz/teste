@@ -1,0 +1,20 @@
+{
+    "parte_1": {
+        "tileset": "Retornou um tileset"
+    },
+    "parte_2": {
+        "music": "Retornou um music"
+    },
+    "parte_3": {
+        "cinematic": "Retornou um cinematic"
+        },
+    "parte_4": {
+        "dialogo": "Retornou um diálogo"
+    },
+    "parte_5": {
+        "alterar": "cenaAtual","valor":2
+    },
+    "parte_6": {
+        "escolhas": "Retornou um escolhas"
+    }
+}
